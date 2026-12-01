@@ -20,6 +20,11 @@ Log in to Your VPS in Terminal
  ssh root@your_vps_ip
 ```
 
+```bash
+ sudo ss -lntp
+```
+
+
 Update and Upgrade Your System
 
 ```bash
