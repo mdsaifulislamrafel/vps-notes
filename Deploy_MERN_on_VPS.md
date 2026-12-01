@@ -20,6 +20,8 @@ Log in to Your VPS in Terminal
  ssh root@your_vps_ip
 ```
 
+কোন অ্যাপ কোন Port-এ চলছে দেখো (সবচেয়ে কাজের কমান্ড)
+
 ```bash
  sudo ss -lntp
 ```
