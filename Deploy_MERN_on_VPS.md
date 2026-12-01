@@ -91,8 +91,17 @@ Installing pm2 to Start Backend
 ```bash
  npm install -g pm2
 ```
+Simple Backend
 ```bash
  pm2 start server.js --name project-backend
+```
+Just Next js
+```bash
+ pm2 start npm --name "nextjs-app" -- run start
+```
+Advance Backend
+```bash
+ pm2 start npm --name "app-backend" -- run start:prod
 ```
 Start Backend on startup
 ```bash
